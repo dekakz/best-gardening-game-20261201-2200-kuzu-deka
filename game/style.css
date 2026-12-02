@@ -1,0 +1,33 @@
+/* Sunpetal Farm — the page around the canvas: dark soil frame, centered game. */
+html, body {
+  margin: 0;
+  height: 100%;
+  overflow: hidden;
+  background: #2e2113;
+}
+
+#game {
+  position: fixed;
+  inset: 0;
+  margin: auto;
+  max-width: 100vw;
+  max-height: 100vh;
+  width: auto;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  touch-action: none;
+  cursor: pointer;
+  outline: none;
+  box-shadow: 0 0 0 4px #4a2c14, 0 12px 48px rgba(0, 0, 0, 0.6);
+}
+
+/* Read aloud, never shown: the status line screen readers announce. */
+#status {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
+}
